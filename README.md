@@ -1,6 +1,6 @@
 # Career 180 - Mini LMS Platform 🚀
 
-[![Tests](https://github.com/Omar-AAyman/Mini-LMS-Task/actions/workflows/tests.yml/badge.svg)](https://github.com/Omar-AAyman/Mini-LMS-Task/actions/workflows/tests.yml)
+[![Tests](https://github.com/Omar-AAyman/mini-lms-filament/actions/workflows/tests.yml/badge.svg)](https://github.com/Omar-AAyman/mini-lms-filament/actions/workflows/tests.yml)
 
 A high-performance, secure Learning Management System (LMS) built with **Laravel 12**, **Livewire 3**, **Alpine.js**, and **Filament v3**. This platform features a sleek dark-themed frontend for students and a comprehensive analytics dashboard for administrators.
 
